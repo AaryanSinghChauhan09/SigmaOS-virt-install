@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-virt-install: virt install component model.
 //!
 //! Real implementation: installs, events, validation, deterministic storage.
