@@ -3,7 +3,7 @@ name = "SigmaOS-virt-install"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS virt-install component - virtualization"
+description = "SigmaOS virt-install component - backend dispatch"
 
 [lib]
 name = "virt_install"
