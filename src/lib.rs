@@ -1,5 +1,9 @@
 //! virt-install — backend-dispatch library.
+//!
+//! Plus a virt-install CLI model: arg parsing into InstallSpec
+//! (source/disk/net/graphics), validation issues, domain XML render.
 #![forbid(unsafe_code)]
+pub mod virt_install;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
