@@ -1,6 +1,6 @@
 ---
 name: sigmaos-virt-install-maintenance
-description: Maintain SigmaOS-virt-install (system): virt-install component
+description: "Maintain SigmaOS-virt-install (system): virt-install component"
 ---
 
 # SigmaOS-virt-install Maintenance & Parity Skill
