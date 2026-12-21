@@ -7,7 +7,7 @@ description = "virt-install multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-virt-install"]
 depends_on = []
 
 [maturity]
