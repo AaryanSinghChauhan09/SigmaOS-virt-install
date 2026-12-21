@@ -3,7 +3,7 @@ name = "SigmaOS-virt-install"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "virt-install component"
+description = "virt-install multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
