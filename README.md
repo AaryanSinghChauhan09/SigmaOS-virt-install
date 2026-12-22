@@ -1,6 +1,6 @@
 # SigmaOS-virt-install
 
-- **Description:** virt-install component
+- **Description:** virt-install multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~611 non-empty LOC
 - **Tests:** `tests/` present
