@@ -4,7 +4,7 @@ virt-install component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-virt-install`
 - **Maturity:** Implemented
 - **Language:** rust
 
